@@ -35,17 +35,17 @@ export default function Hero() {
       >
         <img
           src={HERO_DEMO_BG}
-          alt="Hero background"
+          alt="Safvra Concepts bespoke furniture and interior fit-out showcase"
           fetchPriority="high"
           width={1920}
           height={1080}
           className="h-full w-full object-cover object-center"
         />
-        {/* Subtle atmospheric gradient so foreground text & giant "Creative" wordmark stay crisp */}
+        {/* Subtle atmospheric gradient so foreground text & giant "Furniture" wordmark stay crisp */}
         <div className="absolute inset-0 bg-gradient-to-r from-black/25 via-transparent to-black/15" />
       </div>
 
-      {/* Giant Oversized White Background Typography ("Creativity") */}
+      {/* Giant Oversized White Background Typography ("Furniture") */}
       <div
         aria-hidden="true"
         className="pointer-events-none absolute bottom-6 sm:bottom-[-7.5%] left-0 right-0 z-10 flex items-end justify-start overflow-hidden pl-2 sm:pl-6"
@@ -57,7 +57,7 @@ export default function Hero() {
           className="transition-transform duration-700 ease-out"
         >
           <span className="block font-sans text-[28vw] sm:text-[26vw] lg:text-[24vw] font-medium tracking-[-0.055em] leading-[0.82] text-white whitespace-nowrap">
-            Creativity
+            Furniture
           </span>
         </div>
       </div>
@@ -67,7 +67,7 @@ export default function Hero() {
         {/* Left Upper-Middle Headline + Dual Pill CTA */}
         <div className="my-auto pt-4 sm:pt-8 max-w-[340px] sm:max-w-[390px] pointer-events-auto">
           <h1 className="animate-fade-up text-[22px] sm:text-[26px] lg:text-[28px] font-medium tracking-[-0.028em] leading-[1.26] text-white drop-shadow-[0_2px_12px_rgba(0,0,0,0.25)]">
-            I craft high-impact AI photo &amp; video that help brands stand out.
+            We craft bespoke furniture &amp; luxury interiors that bring every space to life.
           </h1>
 
           {/* Dual Pill Button + Orange Circle Arrow Button */}
@@ -116,7 +116,7 @@ export default function Hero() {
               <div className="relative h-[74px] w-[74px] sm:h-[82px] sm:w-[82px] shrink-0 overflow-hidden rounded-[14px] bg-[#181818]">
                 <img
                   src={BIO_AVATAR_SRC}
-                  alt="Allam portrait thumbnail"
+                  alt="Safvra Concepts bespoke furniture thumbnail"
                   width={82}
                   height={82}
                   className="h-full w-full object-cover transition-transform duration-500 hover:scale-110"
@@ -131,10 +131,11 @@ export default function Hero() {
                   className="inline-block h-1.5 w-1.5 rounded-full bg-[#FF5526] align-middle mr-1.5 -mt-0.5"
                 />
                 <span className="font-medium text-[#121212]">
-                  Hey, I&apos;m Allam.
+                  Safvra Concepts.
                 </span>{" "}
-                I believe great visuals don&apos;t happen by accident—they&apos;re
-                made. And that&apos;s exactly what I do.
+                We believe timeless furniture doesn&apos;t happen by
+                chance—it&apos;s crafted. And that&apos;s what we build for
+                every space.
               </p>
             </div>
           </div>
